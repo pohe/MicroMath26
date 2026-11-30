@@ -9,6 +9,9 @@ namespace MicroMath26
     /// </summary>
     public class MicroMath
     {
-
+        public int Add( int a, int b)
+        {
+            return a + b; 
+        }
     }
 }
