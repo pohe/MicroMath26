@@ -19,6 +19,13 @@ namespace MicroMath26
             return a - b; 
         }
 
+
+        /// <summary>
+        /// Denne method udfører multiplikation af to tal
+        /// </summary>
+        /// <param name="a">Det ene tal der skal multipliceres</param>
+        /// <param name="b">Det andet tal der skal multipliceres</param>
+        /// <returns></returns>
         public int Multiply(int a, int b)
         {
             return a * b;
